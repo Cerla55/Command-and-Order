@@ -1,0 +1,11 @@
+# Unity generated
+/[Ll]ibrary/
+
+# Build outputs
+*.apk
+*.aab
+*.app
+*.unitypackage
+
+# macOS
+.DS_Store
