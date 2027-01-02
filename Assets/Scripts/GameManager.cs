@@ -22,4 +22,8 @@ public class GameManager : MonoBehaviour
         Debug.Log("Player Quit");
         Application.Quit();
     }
+    void Start()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+    }
 }

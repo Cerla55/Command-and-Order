@@ -10,14 +10,15 @@ public class PrefabRandomizer : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        offScreen = Camera.main.ScreenToWorldPoint(new Vector2(Screen.width, Screen.height));
+        offScreen = Camera.main.ScreenToWorldPoint(new Vector3(Screen.width, Screen.height, Camera.main.transform.position.z));
         StartCoroutine(instantiatePrefab());
     }
 
     private void spawnPrefab()
     {
         GameObject a = Instantiate(prefab) as GameObject;
-        a.transform.position = new Vector2(offScreen.x * -2, Random.Range(-offScreen.y, offScreen.y));
+        float randomX = Random.Range(-offScreen.x, offScreen.x);
+        a.transform.position = new Vector2(randomX, -offScreen.y * 1.5f) ;
     }
 
     IEnumerator instantiatePrefab()

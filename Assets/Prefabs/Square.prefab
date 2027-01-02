@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 5180439232586654995}
   - component: {fileID: 5364124105199648308}
   - component: {fileID: -6171395975979583285}
+  - component: {fileID: -2944041563649706905}
   m_Layer: 0
   m_Name: Square
   m_TagString: Untagged
@@ -155,7 +156,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 0.25
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -180,3 +181,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PrefabBoundary
   speed: 10
+--- !u!114 &-2944041563649706905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8767942332238344151}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e0d10614e0fb46638ba19ec1b9a0f8d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Obj
